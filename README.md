@@ -2,8 +2,8 @@
 
 # Moment of Honor Content
 
-[![Validate content](https://github.com/ChernegaSergiy/moment-of-honor-content/actions/workflows/validate.yml/badge.svg)](https://github.com/ChernegaSergiy/moment-of-honor-content/actions/workflows/validate.yml)
-[![Generate feed](https://github.com/ChernegaSergiy/moment-of-honor-content/actions/workflows/generate-feed.yml/badge.svg)](https://github.com/ChernegaSergiy/moment-of-honor-content/actions/workflows/generate-feed.yml)
+[![Validate content](https://github.com/khvylyna/moment-of-honor-content/actions/workflows/validate.yml/badge.svg)](https://github.com/khvylyna/moment-of-honor-content/actions/workflows/validate.yml)
+[![Generate feed](https://github.com/khvylyna/moment-of-honor-content/actions/workflows/generate-feed.yml/badge.svg)](https://github.com/khvylyna/moment-of-honor-content/actions/workflows/generate-feed.yml)
 
 Content repository for the **Moment of Honor CMS**, the content source for the "Хвилина мовчання" ("Minute of Silence") desktop application.
 
